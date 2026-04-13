@@ -1,0 +1,44 @@
+{
+  "name": "@sanierungskompass/bafa-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for querying BAFA funding programs for energy-efficient buildings in Germany",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "bafa-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "watch": "tsc --watch"
+  },
+  "keywords": [
+    "mcp",
+    "bafa",
+    "energy-efficiency",
+    "building-renovation",
+    "germany",
+    "sanierungskompass"
+  ],
+  "author": "Tim Fellendorf <timfellendorf@googlemail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.7.0",
+    "cheerio": "^1.0.0-rc.12"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "mcp": {
+    "server": {
+      "name": "bafa-foerdermittel",
+      "description": "Query current BAFA BEG funding programs for energy-efficient buildings in Germany",
+      "version": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "programs": [
+    {
+      "key": "BEG_EM",
+      "name": "Bundesförderung für effiziente Gebäude - Einzelmaßnahmen",
+      "description": "Förderung von einzelnen energetischen Maßnahmen an Bestandsgebäuden ohne Sanierungsfahrplan",
+      "type": "Zuschuss",
+      "webUrl": "https://www.bafa.de/DE/Energie/Effiziente_Gebaeude/Effiziente_Gebaeude_im_Bestand/effiziente_gebaeude_node.html"
+    },
+    {
+      "key": "BEG_WG",
+      "name": "Bundesförderung für effiziente Gebäude - Wohngebäude",
+      "description": "Komplexe Sanierungen von Wohngebäuden zu KfW-Standards",
+      "type": "Zuschuss",
+      "webUrl": "https://www.kfw.de"
+    },
+    {
+      "key": "BEG_NWG",
+      "name": "Bundesförderung für effiziente Gebäude - Nichtwohngebäude",
+      "description": "Komplexe Sanierungen von Nichtwohngebäuden zu KfW-Standards",
+      "type": "Zuschuss",
+      "webUrl": "https://www.kfw.de"
+    }
+  ],
+  "measures": [
+    {
+      "id": "heat_pump",
+      "name": "Heizungstausch - Wärmepumpe",
+      "category": "Heizungstechnik",
+      "baseRate": 0.30,
+      "iSFPBonus": 0.05,
+      "climaBonus": 0.20,
+      "maxEligibleCost": 30000,
+      "maxEligibleCostWithISFP": 60000,
+      "applicableProgram": "BEG_EM",
+      "description": "Austausch von fossilen Heizsystemen durch elektrische Wärmepumpen"
+    },
+    {
+      "id": "biomass",
+      "name": "Heizungstausch - Biomasse",
+      "category": "Heizungstechnik",
+      "baseRate": 0.10,
+      "iSFPBonus": 0.05,
+      "climaBonus": 0.00,
+      "maxEligibleCost": 30000,
+      "maxEligibleCostWithISFP": 60000,
+      "applicableProgram": "BEG_EM",
+      "description": "Austausch durch Biomasse-Heizungen (Holz-Pellets, etc.)"
+    },
+    {
+      "id": "wall_insulation",
+      "name": "Wärmedämmung Außenwand",
+      "category": "Gebäudehülle",
+      "baseRate": 0.15,
+      "iSFPBonus": 0.05,
+      "climaBonus": 0.00,
+      "maxEligibleCost": 30000,
+      "maxEligibleCostWithISFP": 60000,
+      "applicableProgram": "BEG_EM",
+      "description": "Wärmedämmung der Außenwandflächen von Bestandsgebäuden"
+    },
+    {
+      "id": "roof_insulation",
+      "name": "Wärmedämmung Dach/Oberste Geschoßdecke",
+      "category": "Gebäudehülle",
+      "baseRate": 0.15,
+      "iSFPBonus": 0.05,
+      "climaBonus": 0.00,
+      "maxEligibleCost": 30000,
+      "maxEligibleCostWithISFP": 60000,
+      "applicableProgram": "BEG_EM",
+      "description": "Wärmedämmung von Dachflächen oder der obersten Geschoßdecke"
+    },
+    {
+      "id": "windows",
+      "name": "Fenster und Außentüren",
+      "category": "Gebäudehülle",
+      "baseRate": 0.15,
+      "iSFPBonus": 0.05,
+      "climaBonus": 0.00,
+      "maxEligibleCost": 30000,
+      "maxEligibleCostWithISFP": 60000,
+      "applicableProgram": "BEG_EM",
+      "description": "Erneuerung von Fenstern und Außentüren zu höheren Dämmanforderungen"
+    },
+    {
+      "id": "ventilation",
+      "name": "Lüftungsanlage mit Wärmerückgewinnung",
+      "category": "Anlagentechnik",
+      "baseRate": 0.15,
+      "iSFPBonus": 0.05,
+      "climaBonus": 0.00,
+      "maxEligibleCost": 30000,
+      "maxEligibleCostWithISFP": 60000,
+      "applicableProgram": "BEG_EM",
+      "description": "Einbau von Lüftungsanlagen mit Wärmerückgewinnung"
+    },
+    {
+      "id": "heating_optimization",
+      "name": "Heizungsoptimierung",
+      "category": "Anlagentechnik",
+      "baseRate": 0.15,
+      "iSFPBonus": 0.05,
+      "climaBonus": 0.00,
+      "maxEligibleCost": 30000,
+      "maxEligibleCostWithISFP": 60000,
+      "applicableProgram": "BEG_EM",
+      "description": "Optimierung von bestehenden Heizungsanlagen (Hydraulischer Abgleich, Pumpentausch, etc.)"
+    },
+    {
+      "id": "solar",
+      "name": "Solarthermie / Photovoltaik",
+      "category": "Erneuerbare Energien",
+      "baseRate": 0.10,
+      "iSFPBonus": 0.05,
+      "climaBonus": 0.00,
+      "maxEligibleCost": 30000,
+      "maxEligibleCostWithISFP": 60000,
+      "applicableProgram": "BEG_EM",
+      "description": "Installation von Solarthermie- oder Photovoltaik-Anlagen"
+    }
+  ],
+  "conditions": {
+    "general": [
+      "Maßnahmen müssen von Fachunternehmen durchgeführt werden",
+      "Antragsstellung vor Maßnahmenbeginn erforderlich",
+      "Verwendung von Fachunternehmen oder Energieberatern verpflichtend",
+      "Gebäude müssen älter als 5 Jahre sein"
+    ],
+    "iSFP": {
+      "description": "Individueller Sanierungsfahrplan (iSFP)",
+      "bonus": "5% zusätzliche Förderung",
+      "condition": "Erstellung durch zugelassenen Energieberater"
+    },
+    "climaBonus": {
+      "description": "Klimaschutzgeschwindigkeit Bonus",
+      "bonus": "Bis zu 20% zusätzlich für Wärmepumpen",
+      "condition": "Rente aus fossilen Heizsystemen (Ölheizung, alte Gasheizung)"
+    }
+  },
+  "lastUpdated": "2025-12-01",
+  "source": "BAFA und KfW offizielle Förderrichtlinien (2025/2026)"
+}
